@@ -67,11 +67,11 @@ https://stackoverflow.com/
 在Kaggle内部，您将找到完成数据科学工作所需的所有代码和数据。立即使用超过19,000个公共数据集和200,000个公共笔记本来征服任何分析。
 https://www.kaggle.com/
 
-*牛客网
+* 牛客网
 牛客网在技术类求职备考、社群交流、企业招聘服务等多个垂直领域影响力均在行业中遥遥领先，产品矩阵包括IT题库、在线编程练习、线上课程、交流社区、竞赛平台、笔面试服务、ATS系统等，用户覆盖全国高校百万IT学习者。
 https://www.nowcoder.com/
 
-*Codecademy
+* Codecademy
 一个在线交互式网站平台，它提供免费编程课堂，其编程语言包括例如Python、JavaScript和Ruby，也包括置标语言例如HTML和CSS。
 https://www.codecademy.com/
 
