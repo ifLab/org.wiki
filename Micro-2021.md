@@ -10,3 +10,4 @@ ifLab小伙伴们的年度总结
 * 21 电信 宋宇然：https://kaguranotamashii.github.io/2022/01/17/2021Review/
 * 21-通信-李昌骏：https://whlcj.github.io/posts/%E6%88%91%E7%9A%842021%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
 * 21-电信-曾张杰：https://saczzj.github.io/2022/01/19/2021.summary/
+* 21-计科-苏文烽：https://mark9200.github.io/2022/01/18/%E5%A4%A7%E4%B8%80%E4%B8%8A%E6%80%BB%E7%BB%93/
