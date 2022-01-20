@@ -21,7 +21,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 
 访问网站 https://www.iflab.org
 
-# 社团的导师信息
+社团的导师信息
 
 https://www.iflab.org/aboutus/mentor/
 
@@ -41,7 +41,7 @@ AI Club：学习人工智能，参加全国高校人工智能大赛（http://aic
 
 可以在https://www.iflab.org/innovationproject/ 看到详细信息，或在新生群咨询如何参加
 
-文章
+# 文章
 提问的智慧  https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/
 
 廖雪峰 https://www.liaoxuefeng.com/
@@ -52,41 +52,41 @@ AI Club：学习人工智能，参加全国高校人工智能大赛（http://aic
 
 建立博客：从域名到服务器部署，推荐看这篇文章及其后续系列
 
-个人成长
+# 个人成长
 Woebot可以显着减少18-28岁的人们的焦虑和抑郁情绪 https://woebothealth.com/
 
-编程社区
-# LeetCode
+# 编程社区
+* LeetCode
 力扣（LeetCode）在全球范围拥有百万用户。现有超过 1750 道题目资源、公司真题等你来战。
 英文 https://leetcode.com/
 中文 https://leetcode-cn.com/
 
-# FreeCodeCamp
+* FreeCodeCamp
 一个友好的社区，您可以在这里免费学习编码。我们的社区已经帮助10,000多人获得了第一份开发人员的工作。我们的全栈Web开发课程是完全免费的，并且可以自行调整进度。我们有数以千计的交互式编码挑战，可帮助您扩展技能。
 中文 https://www.freecodecamp.one/
 英文 https://www.freecodecamp.org/learn/
 
-#StackOverFlow
+* StackOverFlow
 成立于2008年的Stack Overflow是最大的，最受信任的在线社区，对于任何编码学习，分享知识并建立职业的人来说都是如此。每月有超过5000万独特的访问者来Stack Overflow，以帮助解决编码问题，发展新技能并找到工作机会。
 https://stackoverflow.com/
 
-#Kaggle
+* Kaggle
 在Kaggle内部，您将找到完成数据科学工作所需的所有代码和数据。立即使用超过19,000个公共数据集和200,000个公共笔记本来征服任何分析。
 https://www.kaggle.com/
 
-#牛客网
+*牛客网
 牛客网在技术类求职备考、社群交流、企业招聘服务等多个垂直领域影响力均在行业中遥遥领先，产品矩阵包括IT题库、在线编程练习、线上课程、交流社区、竞赛平台、笔面试服务、ATS系统等，用户覆盖全国高校百万IT学习者。
 https://www.nowcoder.com/
 
-#Codecademy
+*Codecademy
 一个在线交互式网站平台，它提供免费编程课堂，其编程语言包括例如Python、JavaScript和Ruby，也包括置标语言例如HTML和CSS。
 https://www.codecademy.com/
 
-#W3School
+* W3School
 W3School 是因特网上最大的 WEB 开发者资源，其中包括全面的教程、完善的参考手册以及庞大的代码库。
 https://www.w3school.com.cn
 
-书籍
+# 书籍
 人文
 
 理想国 柏拉图
@@ -143,7 +143,7 @@ why we sleep
 
 hackernews 荐书网站 Hacker News Books
 
-电影
+# 电影
 Matrix https://movie.douban.com/subject/1291843/
 
 Inception https://movie.douban.com/subject/1291843/
@@ -168,7 +168,7 @@ Ex Machina https://movie.douban.com/subject/4160540/
 
 I, Robot https://movie.douban.com/subject/1308843/
 
-在线课程
+# 在线课程
 [初级课程] 哈佛大学 计算机导论CS50 https://www.edx.org/course/introduction-computer-science-harvardx-cs50x
 
 [初级课程] 斯坦福大学 计算机导论CS101 https://online.stanford.edu/course/computer-science-101-self-paced
@@ -203,45 +203,48 @@ https://github.com/ossu/computer-science
 GitHub中文排行榜，帮助你发现高分优秀中文项目
 https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts
 
-通用工具
-GitHub学生开发包 https://education.github.com/
-JetBrain学生免费开发工具 https://www.jetbrains.com/student/
-供合格的且可进行学位授予的高等教育机构免费使用的苹果开发账号 https://developer.apple.com/cn/programs/ios/university/
+# 通用工具
 
-# Chrome
+* GitHub学生开发包 https://education.github.com/
+* JetBrain学生免费开发工具 https://www.jetbrains.com/student/
+* 供合格的且可进行学位授予的高等教育机构免费使用的苹果开发账号 https://developer.apple.com/cn/programs/ios/university/
+* 亚马逊国内免费套餐 https://www.amazonaws.cn/free/
+* 亚马逊海外免费套餐https://aws.amazon.com/
+
+* Chrome
 最适合开发人员的浏览器，本身体验不如某些国产浏览器，但是其支持众多的插件，功能强大。
 
-# 虚拟机
+* 虚拟机
 VMware或VBox，用于创建虚拟主机，可用于学习Linux等
 
-# FTP：
+* FTP：
 使用FTP工具上传文件到FTP服务器，windows推荐使用：WinSCP。WinSCP不仅仅支持FTP上传，任何一个服务器都可以通过WinSCP连接，然后上传文件。
 
-# Google：
+* Google：
 学会使用Google来搜索，配合英文搜索，国内的百度、搜狗等搜索引擎质量太低。
 
-#Github
+* Github
 全世界最流行的代码仓库，配合git可进行多人协作开发，也可以付费购买无限大空间的私人仓库。每一个程序员都应该有自己的github。官网
 
-# Stackoverflow
+* Stackoverflow
 全世界最流行的IT知识问答社区，水平极高，基本开发中遇到的问题在这里都能找到解决办法。Google搜索IT类问题时给出的答案中大部分也是来自Stackoverflow。国内相似的有segmentfault
 
-#Trello
+* Trello
 一个非常流行的多人协作工具，实际开发中，多人协作开发非常需要一款工具来互相同步工作进度，沟通交流。官网。国内相似的有Teambition
 
-# 印象笔记
+* 印象笔记
 跨平台的可以随时记下你的问题的云端笔记。支持截屏、涂鸦、文字、截取网页正文、整个页面，如果和Chrome的印象笔记插件配套使用，在chrome中搜索时会优先列出印象笔记中已经有的内容。方便以后最快速的找到曾经解决过的问题的答案。推荐使用Chrome插件。
 
-#划词翻译
+* 划词翻译
 Chrome有相关插件，也有单独的软件，点击单词即可翻译成中文，查阅英文文档时非常方便。
 
-# TeamViewer
+* TeamViewer
 一款远程控制软件，能够绕过win8以后禁止远程操作C盘等安全限制，在需要远程协助时极为方便。
 
-# 欧路词典。
+* 欧路词典。
 完美解决了在日常学习过程中，需要反复切换 app 进行单词查询，只需要双击两边 command + c 即可通过小窗方式列出翻译结果。
 
-开发工具：
+# 开发工具：
 编译器：
 Mac：Xcode
 Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
