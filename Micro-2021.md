@@ -14,3 +14,4 @@ ifLab小伙伴们的年度总结
 * 审计2101 董书君：https://blog.csdn.net/m0_63377966/article/details/122598672?utm_source=app&app_version=5.0.0&code=app_1562916241&uLinkId=usr1mkqgl919blen
 * 计审2102吴喆昊：https://wzh003.github.io/2022/01/21/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
 * 20-软工-朱鹏辉：https://zhuph2.github.io/
+* 21 计类 夏方方：https://jhlgxff.github.io/2022/01/19/2021%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
