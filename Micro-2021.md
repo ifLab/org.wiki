@@ -12,3 +12,4 @@ ifLab小伙伴们的年度总结
 * 21-电信-曾张杰：https://saczzj.github.io/2022/01/19/2021.summary/
 * 21-计科-苏文烽：https://mark9200.github.io/2022/01/18/%E5%A4%A7%E4%B8%80%E4%B8%8A%E6%80%BB%E7%BB%93/
 * 审计2101 董书君：https://blog.csdn.net/m0_63377966/article/details/122598672?utm_source=app&app_version=5.0.0&code=app_1562916241&uLinkId=usr1mkqgl919blen
+* 20-软工-朱鹏辉：https://zhuph2.github.io/
