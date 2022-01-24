@@ -18,3 +18,4 @@ ifLab小伙伴们的年度总结
 * 21-通信-叶雪柔：https://luckyyxr.github.io/posts/my-first-post/
 * 20-计科-王安忆：https://waywww.github.io/posts/wayblog/
 * 21-通信-李若妍：https://liruoyan1225.github.io/2022/01/22/2021%E6%80%BB%E7%BB%93/
+* 20-计科-王子宇：https://wzyass.github.io/2022/01/23/%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2%E6%96%87%E7%AB%A0/
