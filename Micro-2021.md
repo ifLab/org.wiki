@@ -15,3 +15,4 @@ ifLab小伙伴们的年度总结
 * 计审2102吴喆昊：https://wzh003.github.io/2022/01/21/%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
 * 20-软工-朱鹏辉：https://zhuph2.github.io/
 * 21 计类 夏方方：https://jhlgxff.github.io/2022/01/19/2021%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
+* 21-通信-叶雪柔：https://luckyyxr.github.io/posts/my-first-post/
