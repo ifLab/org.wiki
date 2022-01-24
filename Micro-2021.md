@@ -16,3 +16,5 @@ ifLab小伙伴们的年度总结
 * 20-软工-朱鹏辉：https://zhuph2.github.io/
 * 21 计类 夏方方：https://jhlgxff.github.io/2022/01/19/2021%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93/
 * 21-通信-叶雪柔：https://luckyyxr.github.io/posts/my-first-post/
+* 20-计科-王安忆：https://waywww.github.io/posts/wayblog/
+* 21-通信-李若妍：https://liruoyan1225.github.io/2022/01/22/2021%E6%80%BB%E7%BB%93/
