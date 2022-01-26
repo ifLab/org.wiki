@@ -22,3 +22,4 @@ ifLab小伙伴们的年度总结
 * 20-计科-王子宇：https://wzyass.github.io/2022/01/23/%E7%AC%AC%E4%B8%80%E7%AF%87%E5%8D%9A%E5%AE%A2%E6%96%87%E7%AB%A0/
 * 21-大数据-张智皓：https://accelerator2333.github.io/2022/01/25/2021%E5%A4%A7%E4%B8%80%E4%B8%8A%E6%80%BB%E7%BB%93/
 * 21-大数据-王鹏：https://wp2002.github.io/2022/01/19/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/
+* 21-计科-曾德铭：https://adeeee9.github.io/post/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/
