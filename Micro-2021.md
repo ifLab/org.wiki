@@ -3,6 +3,7 @@
 ifLab小伙伴们的年度总结
 
 * 翁培钧 http://pjhubs.com/2021/12/31/2021final/
+* 18-软工-王衔飞：https://mp.weixin.qq.com/s/eH_Z7Mj9lzyCTIm3Qp4QYw
 * 20-计科-陈绵康：https://chenmiankang.com/2022/01/17/2021Summary/
 * 21-软工-崔同鑫：https://kennysssssssss.github.io/
 * 21-计算-蒙桥凤：(视频)https://www.bilibili.com/video/BV1Ba411m7q8?from=search&seid=1734313940187340722&spm_id_from=333.337.0.0
