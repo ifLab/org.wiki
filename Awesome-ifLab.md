@@ -4,6 +4,14 @@
 ## 设计
 [Figma](https://www.figma.com/) Figma connects everyone in the design process so teams can deliver better products, faster. 
 
+## 比赛
+[CodeForce](https://codeforces.com/)
+Codeforces 是一个加入对编程竞赛感兴趣并参与其中的人们的项目。一方面，Codeforces 是一个致力于编程和编程竞赛的社交网络。另一方面，它是一个定期举办比赛的平台，参与者的技能通过他们的评分来反映，以前的比赛可以用来准备。Codeforces 不断发展，我们计划改进平台，让参与者有机会组织自己的比赛，为项目填充学习内容，将 Codeforces 开发为培训和学习平台。
+
+[Kaggle](https://www.kaggle.com/)
+Kaggle 竞赛旨在为处于机器学习职业生涯各个不同阶段的参赛者提供挑战。因此，它们非常多样化，种类繁多。
+Kaggle 的社区由来自世界各地的具有各种技能和背景的数据科学家和机器学习者组成。我们坚信，当我们接受差异时，我们的社区和该领域的未来会更加光明。
+
 ## 在线工具
 [OSChina 在线工具](http://tool.oschina.net) 
 [JSON在线解析](https://www.json.cn/) 
