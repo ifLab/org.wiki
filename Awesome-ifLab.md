@@ -25,10 +25,10 @@
 [Flask](http://docs.jinkan.org/docs/flask/index.html) 
 
 ## Web
-[codePen](https://codepen.io)——在线运行一段代码 
-[RFC 中文](http://www.cnpaf.net/class/rfcall/) 
-[HTTP 状态码详解](http://tool.oschina.net/commons?type=5) 
-[FreeCodeCamp](https://freecodecamp.cn) 
+[codePen](https://codepen.io)——在线运行一段代码  
+[RFC 中文](http://www.cnpaf.net/class/rfcall/)   
+[HTTP 状态码详解](http://tool.oschina.net/commons?type=5)   
+[FreeCodeCamp](https://freecodecamp.cn)   
 
 ## Android
 [Android基础入门教程](https://www.runoob.com/w3cnote/android-tutorial-intro.html)
