@@ -76,7 +76,6 @@
 [小程序设计指南](https://developers.weixin.qq.com/miniprogram/design/)  
 [小程序云开发官方文档](https://developers.weixin.qq.com/miniprogram/dev/wxcloud/basis/getting-started.html)  
 [小程序社区](http://www.wxapp-union.com/)——源码/作品分享  
-
 [Taro | 多端统一开发解决方案](https://taro.aotu.io/)——由京东“凹凸实验室”开发  
 [mpvue](http://mpvue.com/)——由美团开发  
 [Megalo | 基于Vue的小程序框架](https://megalojs.org/)——由网易考拉开发  
