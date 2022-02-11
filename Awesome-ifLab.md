@@ -2,36 +2,36 @@
 在此汇集 ifLab 各位成员所收集到对未来学弟学妹们有帮助的资源，不定期更新......
 
 ## 设计
-[Figma](https://www.figma.com/) Figma connects everyone in the design process so teams can deliver better products, faster.
+[Figma](https://www.figma.com/) Figma connects everyone in the design process so teams can deliver better products, faster. 
 
 ## 在线工具
-[OSChina 在线工具](http://tool.oschina.net)
-[JSON在线解析](https://www.json.cn/)
+[OSChina 在线工具](http://tool.oschina.net) 
+[JSON在线解析](https://www.json.cn/) 
 
 
 ## 在线学习平台
-[1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台
-[实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼
-[Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组
-[泊学](https://boxueio.com)
+[1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台 
+[实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼 
+[Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组 
+[泊学](https://boxueio.com) 
 
 ## 后端
-[bmob](https://www.bmob.cn)——后端云开发
-[知晓云](https://cloud.minapp.com/)——后端云开发
-[Pokémon API](https://pokeapi.co)——精灵宝可梦官方 API
-[shell 教程](http://www.runoob.com/linux/linux-shell.html)
-[基于 CentOS 搭建微信小程序服务](https://cloud.tencent.com/developer/labs/lab/10004?fromSource=gwzcw.436801.436801.436801)
-[Flask-RESTful API](http://flask-restful.readthedocs.io/en/latest/)
-[Flask](http://docs.jinkan.org/docs/flask/index.html)
+[bmob](https://www.bmob.cn)——后端云开发 
+[知晓云](https://cloud.minapp.com/)——后端云开发 
+[Pokémon API](https://pokeapi.co)——精灵宝可梦官方 API 
+[shell 教程](http://www.runoob.com/linux/linux-shell.html) 
+[基于 CentOS 搭建微信小程序服务](https://cloud.tencent.com/developer/labs/lab/10004?fromSource=gwzcw.436801.436801.436801) 
+[Flask-RESTful API](http://flask-restful.readthedocs.io/en/latest/) 
+[Flask](http://docs.jinkan.org/docs/flask/index.html) 
 
 ## Web
-[codePen](https://codepen.io)——在线运行一段代码
-[RFC 中文](http://www.cnpaf.net/class/rfcall/)
-[HTTP 状态码详解](http://tool.oschina.net/commons?type=5)
-[FreeCodeCamp](https://freecodecamp.cn)
+[codePen](https://codepen.io)——在线运行一段代码 
+[RFC 中文](http://www.cnpaf.net/class/rfcall/) 
+[HTTP 状态码详解](http://tool.oschina.net/commons?type=5) 
+[FreeCodeCamp](https://freecodecamp.cn) 
 
 ## Android
-[ Android基础入门教程](https://www.runoob.com/w3cnote/android-tutorial-intro.html)
+[Android基础入门教程](https://www.runoob.com/w3cnote/android-tutorial-intro.html)
 
 ## iOS
 [Objc.cn](https://www.objccn.io/issues/)  
