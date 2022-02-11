@@ -11,7 +11,7 @@
 
 
 ## 在线学习平台
-[1 纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台
+[1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台
 
 [实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼
 
@@ -21,17 +21,26 @@
 
 ## 后端
 [bmob](https://www.bmob.cn)——后端云开发
+
 [知晓云](https://cloud.minapp.com/)——后端云开发
+
 [Pokémon API](https://pokeapi.co)——精灵宝可梦官方 API
+
 [shell 教程](http://www.runoob.com/linux/linux-shell.html)
+
 [基于 CentOS 搭建微信小程序服务](https://cloud.tencent.com/developer/labs/lab/10004?fromSource=gwzcw.436801.436801.436801)
+
 [Flask-RESTful API](http://flask-restful.readthedocs.io/en/latest/)
+
 [Flask](http://docs.jinkan.org/docs/flask/index.html)
 
 ## Web
 [codePen](https://codepen.io)——在线运行一段代码
+
 [RFC 中文](http://www.cnpaf.net/class/rfcall/)
+
 [HTTP 状态码详解](http://tool.oschina.net/commons?type=5)
+
 [FreeCodeCamp](https://freecodecamp.cn)
 
 ## Android
