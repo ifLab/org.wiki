@@ -1,15 +1,22 @@
 ## 前言
 在此汇集 ifLab 各位成员所收集到对未来学弟学妹们有帮助的资源，不定期更新......
 
+## 设计
+[Figma](https://www.figma.com/) Figma connects everyone in the design process so teams can deliver better products, faster.
+
 ## 在线工具
 [OSChina 在线工具](http://tool.oschina.net)
+
 [JSON在线解析](https://www.json.cn/)
 
 
 ## 在线学习平台
 [1 纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台
+
 [实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼
+
 [Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组
+
 [泊学](https://boxueio.com)
 
 ## 后端
