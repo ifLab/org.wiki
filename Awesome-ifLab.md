@@ -10,10 +10,10 @@
 
 
 ## 在线学习平台
-[1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台 
-[实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼 
-[Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组 
-[泊学](https://boxueio.com) 
+[1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台   
+[实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼   
+[Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组   
+[泊学](https://boxueio.com)   
 
 ## 后端
 [bmob](https://www.bmob.cn)——后端云开发   
