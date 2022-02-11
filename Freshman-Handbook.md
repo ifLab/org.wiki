@@ -201,14 +201,13 @@ https://github.com/ossu/computer-science
 # 通用工具
 
 * GitHub学生开发包 https://education.github.com/
+* JetBrain学生免费开发工具 https://www.jetbrains.com/student/
 Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
 > 认证edu.cn邮箱使用jetbrains教程：
 > 1. 登录https://mail.bistu.edu.cn/ ，选择mail.bistu.edu.cn，用户名为学号，密码默认为身份证号或者身份证后6位
 > 2. 注册jetbrains官网账户，打开(https://www.jetbrains.com/student/),点击申请按钮，邮箱填写:学号@mail.bistu.edu.cn
 > 3. 打开邮箱确认后即可下载使用
 > 4. 安装时会要求输入密钥或者使用账户登录，直接登录你自己的账户即可免费使用一年。一年后到期重新激活即可。
-
-* JetBrain学生免费开发工具 https://www.jetbrains.com/student/
 * 供合格的且可进行学位授予的高等教育机构免费使用的苹果开发账号 https://developer.apple.com/cn/programs/ios/university/
 * 亚马逊国内免费套餐 https://www.amazonaws.cn/free/
 * 亚马逊海外免费套餐https://aws.amazon.com/
