@@ -268,7 +268,7 @@ iOS开发利器，Xcode包括开发人员为Mac，iPhone，iPad，Apple TV和App
 5、Bugly 用于追踪线上Bug，包括数据统计、堆栈信息。
 6、友盟 用于App 日活、用户路径统计，也可提供第三方SDK集成工具。
 
-Chrome扩展工具
+## Chrome扩展工具
 
 1、JSONView 格式化了接口返回数据，查看方便
 
