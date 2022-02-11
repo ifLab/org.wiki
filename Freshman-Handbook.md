@@ -10,7 +10,8 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * ifLab-B 站  https://b23.tv/q4QtSX
 * ifLab-技术讨论区 https://github.com/ifLab/org/issues  用于提出比较正式的技术问题，方便留存。
 * 微信群“新生群” ，群成员为新生和校内的导师，用于交流和大一、大二的学习、技术相关问题。有问必答，可以随意发问。
-* 微信群“ifLab校友圈“，群成员为社团所有的新老成员，包括毕业多年的校友，交流工作和社会话题更多，讨论内容偏生活。
+* 微信群“ifLab校友圈“，群成员为社团所有的新老成员，交流工作和社会话题更多，讨论内容偏生活。
+* 微信群“实习招聘内推“，群成员为大三大四的同学，讨论实习和就业。
 * GitHub https://github.com/ifLab
 * Slack https://iflab-slack-invite.herokuapp.com/
 * Telegram 请在QQ群联系任意老生邀请加入
@@ -19,7 +20,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 
 # 如果有学习和技术的问题如何获得解答？
 
-首先可以与自己的导师交流获得解答。其实也可以在以上社交网络和其他社团新老成员交流。
+在微信群里开放提问，或者向某个导师直接提问，也可以约导师线下交流。
 
 # 主要活动和项目
 
@@ -196,12 +197,17 @@ https://www.numberphile.com/
 OSSU课程是使用在线资料对计算机科学进行的完整教育。它不仅用于职业培训或职业发展。它适用于那些希望对所有计算学科具有基本概念的正确，全面的基础，以及那些拥有该学科，具有意愿和（最重要的是！）良好习惯的人，可以在很大程度上依靠自己的力量来接受这种教育来自世界各地的学习者社区。它是根据本科计算机科学专业的学位要求减去通识教育（非CS）要求而设计的，因为假定遵循此课程的大多数人已经在CS领域以外接受教育。这些课程本身是世界上最好的课程之一，通常来自哈佛，普林斯顿，麻省理工学院等，但都是为满足以下条件而专门选择的。
 https://github.com/ossu/computer-science
 
-GitHub中文排行榜，帮助你发现高分优秀中文项目
-https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts
 
 # 通用工具
 
 * GitHub学生开发包 https://education.github.com/
+Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
+> 认证edu.cn邮箱使用jetbrains教程：
+> 1. 登录https://mail.bistu.edu.cn/ ，选择mail.bistu.edu.cn，用户名为学号，密码默认为身份证号或者身份证后6位
+> 2. 注册jetbrains官网账户，打开(https://www.jetbrains.com/student/),点击申请按钮，邮箱填写:学号@mail.bistu.edu.cn
+> 3. 打开邮箱确认后即可下载使用
+> 4. 安装时会要求输入密钥或者使用账户登录，直接登录你自己的账户即可免费使用一年。一年后到期重新激活即可。
+
 * JetBrain学生免费开发工具 https://www.jetbrains.com/student/
 * 供合格的且可进行学位授予的高等教育机构免费使用的苹果开发账号 https://developer.apple.com/cn/programs/ios/university/
 * 亚马逊国内免费套餐 https://www.amazonaws.cn/free/
@@ -243,12 +249,7 @@ Chrome有相关插件，也有单独的软件，点击单词即可翻译成中�
 # 开发工具：
 编译器：
 Mac：Xcode
-Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
-> 认证edu.cn邮箱使用jetbrains教程：
-> 1. 登录https://mail.bistu.edu.cn/ ，选择mail.bistu.edu.cn，用户名为学号，密码默认为身份证号或者身份证后6位
-> 2. 注册jetbrains官网账户，打开(https://www.jetbrains.com/student/),点击申请按钮，邮箱填写:学号@mail.bistu.edu.cn
-> 3. 打开邮箱确认后即可下载使用
-> 4. 安装时会要求输入密钥或者使用账户登录，直接登录你自己的账户即可免费使用一年。一年后到期重新激活即可。
+
 编辑器：
 推荐使用atom或sublime
 
@@ -273,4 +274,8 @@ iOS开发利器，Xcode包括开发人员为Mac，iPhone，iPad，Apple TV和App
 1、JSONView 格式化了接口返回数据，查看方便
 
 2、Postman 用于模拟请求测试接口
+
+# 网络资源
+GitHub中文排行榜，帮助你发现高分优秀中文项目
+https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts
 
