@@ -8,5 +8,5 @@ Welcome to the ifLab wiki!
 
 [DataWhale](http://datawhale.club/)
 
-Apple IOS Club
+Apple iOS Club
 
