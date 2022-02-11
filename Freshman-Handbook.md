@@ -14,9 +14,8 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * 微信群“实习招聘内推“，群成员为大三大四的同学，讨论实习和就业。
 * GitHub https://github.com/ifLab
 * Slack https://iflab-slack-invite.herokuapp.com/
-* Telegram 请在QQ群联系任意老生邀请加入
+* Telegram 请联系导师邀请加入
 * QQ群 226219087  / 水群（新人、宣传）
-* 微信公众号，各种微信群，联系导师邀请加入
 
 # 如果有学习和技术的问题如何获得解答？
 
