@@ -23,7 +23,9 @@ OpenCV (Open Source Computer Vision Library) is an open source computer vision a
 https://aws.amazon.com/cn/about-aws/events/summit2021/deepracer-league/
 
 
-# 蒋祝鹏写的入门清单 https://sixone-jiang.github.io/2021/04/20/CV/
+# 蒋祝鹏写的入门清单 
+
+https://sixone-jiang.github.io/2021/04/20/CV/
 
 1. 一些基本准备
 首先我们假设您了解过python语言 （[如果你没有请点击这里](https://www.liaoxuefeng.com/wiki/1016959663602400)）
