@@ -31,6 +31,8 @@ Instructables于2006年夏天从Squid Labs正式剥离出来，并且已经从�
 
 * [微软虚拟学院 ](https://www.microsoftvirtualacademy.com/) Microsoft Learn 是免费的联机培训平台，可提供 Microsoft 产品交互式学习体验。 我们的目标是，通过提供与你的角色和目标相符的引导式和交互式有趣实践内容，帮助你精通我们的技术。
 
+* [crashcourse](https://thecrashcourse.com/)Crash Course is one of the best ways to educate yourself, your classmates, and your family on YouTube!From courses like Astronomy to US History and Anatomy & Physiology it's got you covered with an awesome variety of AP high school curriculum topics. With various witty hosts at your service, you won't even notice you're getting smarter.
+
 # 开放课程
 * [网易公开课](https://open.163.com/)
 
