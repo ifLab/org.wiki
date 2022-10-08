@@ -2,6 +2,7 @@ Welcome to the ifLab wiki!
 
 
 # Our Friends
+
 Apple IOS Club
 
 [FreeCodeCamp](https://www.freecodecamp.org/)
@@ -10,7 +11,7 @@ Apple IOS Club
 
 [Coding Girl](https://www.coding-girls.com/about-us)
 
-[DataWhale](http://datawhale.club/)
+[SegmentFault 思否](https://segmentfault.com/)
 
-Apple iOS Club
+[DataWhale](http://datawhale.club/)
 
