@@ -6,6 +6,8 @@ Welcome to the ifLab wiki!
 
 [ThoughtWorks](https://www.thoughtworks.com/)
 
+[Coding Girl](https://www.coding-girls.com/about-us)
+
 [DataWhale](http://datawhale.club/)
 
 Apple iOS Club
