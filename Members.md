@@ -470,7 +470,7 @@
 * 李媛媛     https://lucylyy.github.io/
 * 王梁安子   https://BZFLL.github.io/
 
-#2022年
+# 2022年
 * 机器人2201王莎莎https://amelia235894.github.io/
 * 大数据2202蔡倡 https://shixinya66.github.io/
 * 网工2201王子童 https://samanwangggg.github.io/
@@ -534,5 +534,5 @@
 * 信计2202赵宏 https://github.com/zhibyy/zhibyy.github.io
 * 信计2202张宇帆 https://github.com/zhangbanai/zhangbanei.github.io
 * 计科2202胡树鄗 https://shujihu.github.io/shujihu/
-* 2103-杜迎聪  doingc/doingc.github.io
+* 2103-杜迎聪  https://doingc/doingc.github.io
 * 信安2202—刘嘉昂 https://wuyhanc.github.io/liu.github.io/
