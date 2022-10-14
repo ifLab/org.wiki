@@ -425,6 +425,7 @@
 * 张瑞  计科1905 
 * 黄显雯 软工1901 
 * 沈嘉轶 计类2008/软工2001
+
 # 2021年
 * 曾德铭     https://ADeeee9.github.io/
 * 曾张杰     https://saczzj.github.io/
@@ -468,3 +469,70 @@
 * 朱鹏辉     http://zhuph2.github.io/
 * 李媛媛     https://lucylyy.github.io/
 * 王梁安子   https://BZFLL.github.io/
+
+#2022年
+* 机器人2201王莎莎https://amelia235894.github.io/
+* 大数据2202蔡倡 https://shixinya66.github.io/
+* 网工2201王子童 https://samanwangggg.github.io/
+* 计科2103 陈国铨 https://changhuaishui.github.io
+* 大数据2202王绎豪  http://yukiiceeee.github.io
+* 大数据2202王绎豪  http://yukiiceeee.github.io
+* 营销2201赵静怡 https://balabalabalaaa.github.io/
+* 大数据2201刘彦希 http://missbyebye.github.io
+* 计类实验2201童书扬  https://shehuirenwy.github.io
+* 大数据2202白东旭 https://deagc123.github.io/
+* 计科2101郭润甲  https://johnjarr.github.io/
+* 机器人2201贾亚东 https://xbdieiong.github.io/
+* 计类实验2201雷蕾 https://thunderingl.github.io/
+* 计科2101苏岩 https://zimzalabim0210.github.io/
+* 软工2201聂子博 https://niezibo1.github.io/
+* 计科2103 纪坤杰https://saltlake002.github.io/
+* 国贸22高一宁 https://g1lkyw.github.io/
+* 计类实验2201杨文杰 https://venicidi.github.io/
+* 电信类2201胡晏鸣 https://huyanmi.github.io/
+* 计类实2202罗明松 https://Jul18Lms.github.io
+* 计科2103 王长赫 https://mikabaka1.github.io/
+* 软工2101翁菲阳 https://BistuWfy1.github.io/
+* 网工2201葛烨 https://geye2004.github.io/
+* 网工潘泽华 https://32w32w.github.io/
+* 计类实验2202王畅 https://fishhots.github.io/
+* 计科2102 甘锦晖 https://geasna.github.io/
+* 计科2102 李润博 https://rookierunboy.github.io
+* 智感2201刘思麟 https://Carbon0640.github.io/
+* 通信2102田丰瑞 https://mysteryne.github.io/
+* 机器人工程2201王子豪 https://github.com/uni96/sb.git
+* 计科2203刘开鹏 https://bistukk.github.io/
+* 计科2104高柳青 https://glq233.github.io/
+* 机器人2201李蒙雨 https://dusimm.github.io/
+* 22网工卓越龚成远 https://amateurly.github.io/
+* 2201软工郑嘉杰 https://zhengjiajie1.github.io/
+* 经管2204刘欣荣 https://justineformal.github.io/
+* 计类实验2202陈世华 https://csh-tt.github.io/
+* 计科2201任杰  https://rj0069.github.io/
+* 电技2202席佳琦 https://m1ss1ngu.github.io/
+* 计科2103邹颖豪 https://miku2333333.github.io/
+* 自控2201周同政 https://zhoutongzheng.github.io/
+* 自控2203王运帷 https://amrice-w.github.io/
+* 计类实验2201高博洋 https://gby0310.github.io/
+* 软工2202赵雨璇 https://zyx101.github.io/
+* 计科郑嘉鑫 https://xhfandm.github.io/
+* 软工2101杜军 https://d-jun-h.github.io/
+* 智能2202寇睿泽 https://kourz.github.io/
+* 通信2202陈羿成 https://aissenchen.github.io/
+* 软工2202 左依晗 https://zyhbb.github.io/
+* 工设2201谢金硕 https://digcess.github.io/
+* 电信2201樊悦 https://natalie-glitch.github.io/
+* 计类实验2202黄佳琪 https://hjq07.github.io/
+* 计类实验2202林鑫城 https://linxincheng1525github.io
+* 软工2201黄继匀 http://Huangjiyun.github.io/
+* 软工 2202 卢田红 http://moyanlth.github.io
+* 计科2104曾俊豪 https://zshhhhh.github.io/
+* 计科2102蔡运生 https://yishengyixiao.github.io/
+* 信管2202范京琳 https://fanjinglinn.github.io
+* 工商2001孙誉翔https://syyyyyx.github.io/
+* 计科2201杜钰泽 https://xiaoairan.github.io/
+* 信计2202赵宏 https://github.com/zhibyy/zhibyy.github.io
+* 信计2202张宇帆 https://github.com/zhangbanai/zhangbanei.github.io
+* 计科2202胡树鄗 https://shujihu.github.io/shujihu/
+* 2103-杜迎聪  doingc/doingc.github.io
+* 信安2202—刘嘉昂 https://wuyhanc.github.io/liu.github.io/
