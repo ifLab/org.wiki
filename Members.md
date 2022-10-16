@@ -537,3 +537,6 @@
 * 计科2202胡树鄗 https://shujihu.github.io/shujihu/
 * 2103-杜迎聪  https://doingc/doingc.github.io
 * 信安2202—刘嘉昂 https://wuyhanc.github.io/liu.github.io/
+* 计科2203孙博辰 https://micheal024.github.io/
+* 商务2201-董雯蓓 https://denglinrunjing.github.io/
+* 软工2202谢凯烨 https://qm7kbu.csb.app/
