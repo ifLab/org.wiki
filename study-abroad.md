@@ -6,9 +6,9 @@
 
 # 德国
 
-https://www.goethe.de/ins/cn/zh/index.html
+歌德学院 https://www.goethe.de/ins/cn/zh/index.html
 
 # 法国
 
-http://afchine.org/
+法盟 http://afchine.org/
 
