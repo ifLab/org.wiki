@@ -612,3 +612,5 @@
 * 孙达 计科2203	
 * 吕镇宇 计类实验2101	 
 * 张子怡 网工2101	 
+* 张博 网工2201 https://1zzhiyuan.github.io/
+* 李吉祥 计科2204 https://skyline10086.github.io/
