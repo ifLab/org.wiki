@@ -452,7 +452,7 @@
 * 王继伦     https://zhuolunlun.github.io/
 * 王鹏      https://wp2002.github.io/
 * 王齐      https://minqo.github.io/
-* 王衔飞     https://xianfei.ml:8001/
+* 王衔飞     https://blog.xianfei.ml/
 * 王鑫玫     无
 * 王子宇     无
 * 吴天济     无
