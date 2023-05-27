@@ -540,7 +540,7 @@
 * 计科2203孙博辰 https://micheal024.github.io/
 * 商务2201-董雯蓓 https://denglinrunjing.github.io/
 * 软工2202谢凯烨 https://qm7kbu.csb.app/
-* 来景祺 计科2201  https：//Southwallq.github.io
+* 来景祺 计科2201  https://Southwallq.github.io
 * 杨浩 机电2203   https://howieyyds.github.io
 * 秦伯恒 计科2202  2022011032  https://DKZ4-S421.github.io
 * 孙焱菁 软工2101  2021011139  https://ccisc.github.io
