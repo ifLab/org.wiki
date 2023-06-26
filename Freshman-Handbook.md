@@ -275,6 +275,9 @@ iOS开发利器，Xcode包括开发人员为Mac，iPhone，iPad，Apple TV和App
 2、Postman 用于模拟请求测试接口
 
 # 网络资源
-GitHub中文排行榜，帮助你发现高分优秀中文项目
-https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts
+https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts GitHub中文排行榜，帮助你发现高分优秀中文项目 
+https://www.open-resume.com/ free, open-source, and powerful resume builder 
+https://interviewing.io/guides/hiring-process  A Senior Engineer’s Guide to FAANG Interviews
+
+
 
