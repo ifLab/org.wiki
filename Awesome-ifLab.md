@@ -13,13 +13,11 @@ Kaggle 竞赛旨在为处于机器学习职业生涯各个不同阶段的参赛�
 Kaggle 的社区由来自世界各地的具有各种技能和背景的数据科学家和机器学习者组成。我们坚信，当我们接受差异时，我们的社区和该领域的未来会更加光明。
 
 ## 在线工具
-[OSChina 在线工具](http://tool.oschina.net) 
-
-[JSON在线解析](https://www.json.cn/) 
 
 [draw.io](https://draw.io) Security-first diagramming for teams.
 
 ## 在线学习平台
+
 [1纳米学习](http://1nami.com/site/168.html)——汇集了众多在线学习平台的平台   
 [实验楼](https://www.shiyanlou.com)——提供项目运行环境，免去学习各个技术需要安装不同环境的烦恼   
 [Crashcourse](https://crashcourse.club/category/)—— Crash course 中文字幕组   
