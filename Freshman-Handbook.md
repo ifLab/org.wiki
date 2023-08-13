@@ -190,6 +190,8 @@ MIT: The Missing Semester of Your CS Education https://missing.csail.mit.edu/
 3blue1brown或3b1b（对于那些不太喜欢绕口令的人）围绕以视觉为先的方法呈现数学。例如线性代数，神经网络，微积分，傅立叶变换，比特币的数学，量子力学等。
 https://www.3blue1brown.com/    [bilibili https://space.bilibili.com/88461692]
 
+https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra 吉尔伯特·斯特朗 (Gilbert Strang) 的《适合所有人的线性代数》的图解笔记
+
 Numberphile由视频记者Brady Haran制作。展览的明星包括数学家和来自世界各地的其他嘉宾。主题从崇高到荒谬……从历史发现到最新突破。
 https://www.numberphile.com/
 
