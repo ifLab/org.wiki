@@ -211,6 +211,7 @@ https://github.com/ossu/computer-science
 
 * GitHub学生开发包 https://education.github.com/
 * 教育免费设计工具Figma https://www.figma.com/education/
+* Office365教育版 https://www.microsoft.com/zh-cn/education/products/office
 * JetBrain学生免费开发工具 https://www.jetbrains.com/student/
 Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
 > 认证edu.cn邮箱使用jetbrains教程：
