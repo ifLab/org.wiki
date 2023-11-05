@@ -25,7 +25,7 @@ Apple IOS Club
 
 [DataWhale](http://datawhale.club/)
 
-[Roblox] (https://roblox.qq.com/)
+[Roblox](https://roblox.qq.com/)
 
 [Coding Girl](https://www.coding-girls.com/about-us)
 
