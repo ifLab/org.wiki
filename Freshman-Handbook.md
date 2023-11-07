@@ -15,6 +15,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * https://github.com/krahets/hello-algo  动画图解、一键运行的数据结构与算法教程 https://www.hello-algo.com/ 
 * https://github.com/ifLab/generative-ai-for-beginners 12 Lessons, Get Started Building with Generative AI
 * Generative AI for Everyone https://www.coursera.org/learn/generative-ai-for-everyone
+* https://github.com/ByteByteGoHq/system-design-101 使用视觉效果和简单术语解释复杂的系统。
 
 # 社交媒体
 
