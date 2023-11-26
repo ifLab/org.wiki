@@ -17,10 +17,11 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * Generative AI for Everyone https://www.coursera.org/learn/generative-ai-for-everyone
 * https://github.com/ByteByteGoHq/system-design-101 使用视觉效果和简单术语解释复杂的系统。
 * https://github.com/AmruthPillai/Reactive-Resume 一款独一无二的简历创建工具，可保护您的隐私。完全安全、可定制、可移植、开源且永久免费。
+* Woebot可以显着减少18-28岁的人们的焦虑和抑郁情绪 https://woebothealth.com/
 
 # 社交媒体
 
-* ifLab-B 站  https://b23.tv/q4QtSX
+* ifLab-B 站  https://space.bilibili.com/27417169
 * ifLab-技术讨论区 https://github.com/ifLab/org/issues  用于提出比较正式的技术问题，方便留存。
 * 微信群“新生群” ，群成员为新生和校内的导师，用于交流和大一、大二的学习、技术相关问题。有问必答，可以随意发问。
 * 微信群“ifLab校友圈“，群成员为社团所有的新老成员，交流工作和社会话题更多，讨论内容偏生活。
@@ -28,7 +29,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * GitHub https://github.com/ifLab
 * Slack https://iflab-slack-invite.herokuapp.com/
 * Telegram 请联系导师邀请加入
-* QQ群 226219087  / 水群（新人、宣传）
+* QQ群 226219087  / 水群（新人、宣传）/ 已弃用
 
 # 如何获得解答？
 
@@ -61,8 +62,6 @@ AI Club：学习人工智能，参加全国高校人工智能大赛（http://aic
 
 建立博客：从域名到服务器部署，推荐看这篇文章及其后续系列
 
-# 个人成长
-Woebot可以显着减少18-28岁的人们的焦虑和抑郁情绪 https://woebothealth.com/
 
 # 编程社区
 * LeetCode
@@ -212,18 +211,12 @@ OSSU课程是使用在线资料对计算机科学进行的完整教育。它不�
 https://github.com/ossu/computer-science
 
 
-# 通用工具
+# 工具
 
 * GitHub学生开发包 https://education.github.com/
 * 教育免费设计工具Figma https://www.figma.com/education/
 * Office365教育版 https://www.microsoft.com/zh-cn/education/products/office
-* JetBrain学生免费开发工具 https://www.jetbrains.com/student/
-Windows或者Linux：jetbrains系列。jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
-> 认证edu.cn邮箱使用jetbrains教程：
-> 1. 登录https://mail.bistu.edu.cn/ ，选择mail.bistu.edu.cn，用户名为学号，密码默认为身份证号或者身份证后6位
-> 2. 注册jetbrains官网账户，打开(https://www.jetbrains.com/student/),点击申请按钮，邮箱填写:学号@mail.bistu.edu.cn
-> 3. 打开邮箱确认后即可下载使用
-> 4. 安装时会要求输入密钥或者使用账户登录，直接登录你自己的账户即可免费使用一年。一年后到期重新激活即可。
+* JetBrain学生免费开发工具 https://www.jetbrains.com/student/ jetbrains支持全平台，几乎每一个流行语言都有其开发工具，快捷键一样，外观配置相同。只要拥有edu.cn结尾的邮箱，就可以申请免费使用付费版。官网。
 * 供合格的且可进行学位授予的高等教育机构免费使用的苹果开发账号 https://developer.apple.com/cn/programs/ios/university/
 * 亚马逊国内免费套餐 https://www.amazonaws.cn/free/
 * 亚马逊海外免费套餐https://aws.amazon.com/
@@ -248,37 +241,9 @@ VMware或VBox，用于创建虚拟主机，可用于学习Linux等
 
 * Notion
 
-* TeamViewer
-一款远程控制软件，能够绕过win8以后禁止远程操作C盘等安全限制，在需要远程协助时极为方便。
+* ToDesk
 
-# 开发工具：
-编译器：
-Mac：Xcode
 
-编辑器：
-推荐使用atom或sublime
-
-图形界面数据库管理工具：
-推荐使用Navicat Premium，支持几乎所有的关系型数据库。可以非常方便的管理数据库。
-
-1、Android Studio
-https://developer.android.com/studio/index.html
-它是Android App的官方集成开发环境，除了满足开发需求还有 APK包分析、模拟器、性能分析等功能。
-2、 ADB (Android Debug Bridge)
-Android Studio 里已有集成，和名字Bridge一样它力图建立PC和Android 设备的桥梁。不光可以在命令行运行，也可在脚本中发挥更大作用。
-3、LeakCanary
-https://github.com/square/leakcanary
-用于检测App内存泄漏情况，当发生时会在通知栏提醒，桌面上会有leak app可查看内存堆栈信息。熟练运用后最好知其原理，有助于深刻理解内存结构、内存回收机制，以及应对面试。配合Memory Analysis Tool 使用、理解更好。
-4、Xcode
-iOS开发利器，Xcode包括开发人员为Mac，iPhone，iPad，Apple TV和Apple Watch创建应用程序所需的一切包括UI，编码，测试和调试的统一工作流。
-5、Bugly 用于追踪线上Bug，包括数据统计、堆栈信息。
-6、友盟 用于App 日活、用户路径统计，也可提供第三方SDK集成工具。
-
-## Chrome扩展工具
-
-1、JSONView 格式化了接口返回数据，查看方便
-
-2、Postman 用于模拟请求测试接口
 
 # 网络资源
 https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts GitHub中文排行榜，帮助你发现高分优秀中文项目 
