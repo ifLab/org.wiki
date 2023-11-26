@@ -247,7 +247,9 @@ VMware或VBox，用于创建虚拟主机，可用于学习Linux等
 
 # 网络资源
 https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts GitHub中文排行榜，帮助你发现高分优秀中文项目 
+
 https://www.open-resume.com/ free, open-source, and powerful resume builder 
+
 https://interviewing.io/guides/hiring-process  A Senior Engineer’s Guide to FAANG Interviews
 
 
