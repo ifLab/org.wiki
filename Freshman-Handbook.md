@@ -22,8 +22,9 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 
 # 社交媒体
 
-* ifLab-B 站  https://space.bilibili.com/27417169
-* ifLab-技术讨论区 https://github.com/ifLab/org/issues  用于提出比较正式的技术问题，方便留存。
+* B站  https://space.bilibili.com/27417169
+* 小宇宙 https://www.xiaoyuzhoufm.com/podcast/64c382564d4a9cdd42a882e0
+* 技术讨论区 https://github.com/ifLab/org/issues  用于提出比较正式的技术问题，方便留存。
 * 微信群“新生群” ，群成员为新生和校内的导师，用于交流和大一、大二的学习、技术相关问题。有问必答，可以随意发问。
 * 微信群“ifLab校友圈“，群成员为社团所有的新老成员，交流工作和社会话题更多，讨论内容偏生活。
 * 微信群“实习招聘内推“，群成员为大三大四的同学，讨论实习和就业。
