@@ -16,6 +16,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * https://github.com/ifLab/generative-ai-for-beginners 12 Lessons, Get Started Building with Generative AI
 * Generative AI for Everyone https://www.coursera.org/learn/generative-ai-for-everyone
 * https://github.com/ByteByteGoHq/system-design-101 使用视觉效果和简单术语解释复杂的系统。
+* https://github.com/AmruthPillai/Reactive-Resume 一款独一无二的简历创建工具，可保护您的隐私。完全安全、可定制、可移植、开源且永久免费。
 
 # 社交媒体
 
