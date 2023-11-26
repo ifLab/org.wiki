@@ -4,6 +4,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * 网站 https://www.iflab.org
 * 导师信息https://www.iflab.org/aboutus/mentor/
 * 社团价值观 https://www.iflab.org/aboutus/values/
+* 常用软件下载 https://share.weiyun.com/zoP4y76o
 
 # New
 * https://github.com/pkuflyingpig/cs-self-learning/ CS 自学指南
