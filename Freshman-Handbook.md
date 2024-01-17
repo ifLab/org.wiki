@@ -7,6 +7,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * 常用软件下载 https://share.weiyun.com/zoP4y76o
 
 # New
+* https://github.com/justjavac/free-programming-books-zh_CN 免费的编程中文书籍索引
 * https://github.com/pkuflyingpig/cs-self-learning/ CS 自学指南
 * https://themissingreadme.com/ 《程序员的README》微信读书有这本书 
 * https://coffeemug.github.io/spakhm.com/posts/01-lingalg-p1/linalg-p1.html 【给程序员的线性代数指南】《Linear Algebra for programmers, part 1》Slava Akhmechet
