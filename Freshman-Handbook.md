@@ -7,6 +7,9 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * 常用软件下载 https://share.weiyun.com/zoP4y76o
 
 # New
+* https://www.open-resume.com/ free, open-source, and powerful resume builder 
+* https://interviewing.io/guides/hiring-process  A Senior Engineer’s Guide to FAANG Interviews
+* https://github.com/easychen/one-person-businesses-methodology-v2.0 一人企业方法论
 * https://github.com/justjavac/free-programming-books-zh_CN 免费的编程中文书籍索引
 * https://github.com/pkuflyingpig/cs-self-learning/ CS 自学指南
 * https://themissingreadme.com/ 《程序员的README》微信读书有这本书 
@@ -250,13 +253,8 @@ VMware或VBox，用于创建虚拟主机，可用于学习Linux等
 
 
 
-# 网络资源
+# 项目资源
 https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts GitHub中文排行榜，帮助你发现高分优秀中文项目 
 
-https://www.open-resume.com/ free, open-source, and powerful resume builder 
-
-https://interviewing.io/guides/hiring-process  A Senior Engineer’s Guide to FAANG Interviews
-
-https://github.com/easychen/one-person-businesses-methodology-v2.0 一人企业方法论
 
 
