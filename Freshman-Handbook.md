@@ -257,5 +257,6 @@ https://www.open-resume.com/ free, open-source, and powerful resume builder
 
 https://interviewing.io/guides/hiring-process  A Senior Engineer’s Guide to FAANG Interviews
 
+https://github.com/easychen/one-person-businesses-methodology-v2.0 一人企业方法论
 
 
