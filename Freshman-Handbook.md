@@ -16,7 +16,7 @@ ifLab社团的成员通过自学学习，社团提供学习的组织方式–社
 * https://themissingreadme.com/ 《程序员的README》微信读书有这本书 
 * https://coffeemug.github.io/spakhm.com/posts/01-lingalg-p1/linalg-p1.html 【给程序员的线性代数指南】《Linear Algebra for programmers, part 1》Slava Akhmechet
 * https://github.com/ossu/computer-science#open-source-society-university OSSU 课程是使用在线材料的完整计算机科学教育。
-* roadmap.sh 假如你想学习某一项新技术，选择技术关键词以后就会生成一个对应的路线图，从易到难，并且配有要学习对应知识点的文档，整个内容是社区驱动的，会不断的更新。同时技术点也很多，几乎涵盖了前端后端等大部分的内容。
+* [roadmap.sh](https://roadmap.sh/) 假如你想学习某一项新技术，选择技术关键词以后就会生成一个对应的路线图，从易到难，并且配有要学习对应知识点的文档，整个内容是社区驱动的，会不断的更新。同时技术点也很多，几乎涵盖了前端后端等大部分的内容。
 * https://www.bottomupcs.com/ 自下而上的计算机科学
 * https://github.com/krahets/hello-algo  动画图解、一键运行的数据结构与算法教程 https://www.hello-algo.com/ 
 * https://github.com/ifLab/generative-ai-for-beginners 12 Lessons, Get Started Building with Generative AI
